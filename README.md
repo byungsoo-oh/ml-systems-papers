@@ -1051,6 +1051,7 @@ For arXiv preprints, please see [`README_arxiv.md`](README_arxiv.md).
 - [SC'25] [UltraAttn: Efficiently Parallelizing Attention through Hierarchical Context-Tiling](https://dl.acm.org/doi/full/10.1145/3712285.3759894)
 - [SC'25] [RingX: Scalable Parallel Attention for Long-Context Learning on HPC](https://dl.acm.org/doi/abs/10.1145/3712285.3759859)
 - [NeurIPS'25] [StarTrail: Concentric Ring Sequence Parallelism for Efficient Near-Infinite-Context Transformer Model Training](https://openreview.net/forum?id=PxximqJil4)
+- [NeurIPS'25] [Knowing When to Stop: Efficient Context Processing via Latent Sufficiency Signals](https://arxiv.org/abs/2502.01025) [[Code](https://github.com/ruoyuxie/when-to-stop)]
 - [SOSP'25] [DCP: Addressing Input Dynamism In Long-Context Training via Dynamic Context Parallelism](https://dl.acm.org/doi/abs/10.1145/3731569.3764849)
 - [ACL'25] [MiniKV: Pushing the Limits of 2-Bit KV Cache via Compression and System Co-Design for Efficient Long Context Inference](https://aclanthology.org/2025.findings-acl.952.pdf)
 - [ASPLOS'25] [FlexSP: Accelerating Large Language Model Training via Flexible Sequence Parallelism](https://dl.acm.org/doi/abs/10.1145/3676641.3715998)
